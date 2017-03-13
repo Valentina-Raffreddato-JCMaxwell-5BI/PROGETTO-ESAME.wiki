@@ -1,0 +1,2 @@
+**L'American National Standards Institute (Istituto Americano di Normalizzazione, più noto come ANSI) è un'organizzazione privata senza fini di guadagno che definisce standard industriali per gli Stati Uniti. **
+**È membro dell'ISO (Organizzazione Internazionale degli Standard) e dell'IEC (Commissione Elettrotecnica Internazionale).**
