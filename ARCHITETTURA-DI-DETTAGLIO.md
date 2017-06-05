@@ -12,7 +12,7 @@ Contenente gli attributi:
 * username varchar(255),
 * password varchar(255)
    ### 2. Per le prenotazioni 
-conterrà gli attributi:
+Conterrà gli attributi:
  ..
 
 
