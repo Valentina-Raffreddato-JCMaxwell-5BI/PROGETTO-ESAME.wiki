@@ -11,8 +11,7 @@ Contenente gli attributi:
 * data_nascita ,
 * username varchar(255),
 * password varchar(255)
-
-  ### 2. Per le prenotazioni 
+   ### 2. Per le prenotazioni 
 conterrà gli attributi:
  ..
 
