@@ -2,8 +2,9 @@
 Per la realizzazione del progetto si creano diversi database. 
 il database conterrà diverse tabelle: 
 
-  1. Per la registrazione/login
+  ### 1. Per la registrazione/login
 Contenente gli attributi:
+
 * id_ varchar(255) chiave primaria.
 * nome varchar(255), 
 * cognome varchar (255), 
@@ -11,9 +12,9 @@ Contenente gli attributi:
 * username varchar(255),
 * password varchar(255)
 
-  2. Per le prenotazioni 
+  ### 2. Per le prenotazioni 
 conterrà gli attributi:
--
+ ..
 
 
 COSA PERMETTONO?
