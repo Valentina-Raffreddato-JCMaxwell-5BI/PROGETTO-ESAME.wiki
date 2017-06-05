@@ -16,8 +16,10 @@ la stampa di un report per ogni docente, bottone il quale ti riporta al sito del
 Permette di effettuare la prenotazione delle aule e dei laboratori selezionando la classe che si desidera.
 
 ### MODIFICA/ANNULLAMENTO PRENOTAZIONE 
+In corso di svolgimento
 
 ### STAMPA REPORT
+In corso di svolgimento
 
 ### RITORNA AL SITO DELLA SCUOLA
 Cliccando il tasto HOME si ritornerà al sito della scuola (nel nostro caso : http://www.jcmaxwell.it/max/)
